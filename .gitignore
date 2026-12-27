@@ -1,0 +1,40 @@
+﻿# Python environment
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Secrets and environment variables
+.env
+.env.*
+!.env.example
+
+# Model weights and trained models
+*.pt
+*.pth
+*.onnx
+*.pkl
+
+# Private surveillance footage
+evidence/
+media/clips/
+media/snapshots/
+
+# Generated reports
+reports/
+
+# Private datasets and database files
+surveillance_ml_dataset.csv
+
+*.dump
+*.sqlite3
+*.db
+
+# Backup files
+_backup_unused_files/
+
+# IDE and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

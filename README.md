@@ -164,3 +164,89 @@ GitHub: https://github.com/Thajin-T
 
 This project was developed as part of practical learning and skill development in Data Science, Computer Vision, and Machine Learning.
 
+
+## Installation and Setup
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/Thajin-T/Smart-Surveillance-System.git
+cd Smart-Surveillance-System
+```
+
+### 2. Create a Virtual Environment
+
+```bash
+python -m venv venv
+```
+
+### 3. Activate the Virtual Environment (Windows)
+
+```bash
+venv\Scripts\activate
+```
+
+### 4. Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 5. Configure PostgreSQL
+
+Install PostgreSQL and make sure its service is running.
+
+Create the database:
+
+```sql
+CREATE DATABASE smart_surveillance;
+```
+
+Execute the database schema:
+
+```bash
+psql -U postgres -d smart_surveillance -f database/schema.sql
+```
+
+The schema creates the following four tables:
+
+- incidents
+- detections
+- incident_reports
+- model_predictions
+
+### 6. Database Connection
+
+| Setting | Value |
+|---|---|
+| Host | localhost |
+| Port | 5432 |
+| Database | smart_surveillance |
+| Username | postgres |
+| Password | Your PostgreSQL password |
+
+Use your own PostgreSQL password. Never publish database credentials.
+
+## Running the Application
+
+### 1. Start the Surveillance System
+
+```bash
+python multiple_zone_monitoring_video_evidence.py
+```
+
+### 2. Start the Incident Management Dashboard
+
+Open another terminal in the project folder and run:
+
+```bash
+streamlit run incident_manager_nlp.py
+```
+
+## Important Notes
+
+- The project uses a pretrained YOLOv8m model for person detection.
+- The Random Forest component is an experimental machine learning enhancement.
+- The model predictions should not be treated as reliable security decisions.
+- Camera access and a configured PostgreSQL database are required.
+

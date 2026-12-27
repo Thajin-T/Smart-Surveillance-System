@@ -1,0 +1,9 @@
+
+streamlit
+psycopg2-binary
+pandas
+joblib
+ultralytics
+opencv-python
+torch
+scikit-learn
